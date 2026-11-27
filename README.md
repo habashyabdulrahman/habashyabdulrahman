@@ -1,16 +1,21 @@
-## Hi there 👋
+### Habashy Abdulrahman
+**Software Engineer** — Backend, Systems & CS Fundamentals.
 
-<!--
-**habashyabdulrahman/habashyabdulrahman** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+- Building backend services, web applications, and desktop tools.
+- Focusing on computer science fundamentals and problem-solving in **C++** ([`CPP-Journey`](https://github.com/habashyabdulrahman/CPP-Journey)).
+- Working daily on Linux with a focus on clean architecture and reliable code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech Stack
+
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | `C++` · `C#` · `Python` · `TypeScript` · `JavaScript` |
+| **Backend & Data** | `Node.js` · `Express` · `PostgreSQL` · `Supabase` · `Firebase` |
+| **Web & Desktop** | `Next.js` · `React` · `Electron` · `Tailwind CSS` |
+| **Environment** | `Linux` · `Git` · `Bash` |
+
+---
+
+[Portfolio](https://habashyabdulrahman.com/) · [LinkedIn](https://www.linkedin.com/in/habashy-abdulrahman) · [X](https://x.com/H0Abdulrahman)
