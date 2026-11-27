@@ -18,4 +18,4 @@
 
 ---
 
-[Portfolio](https://habashyabdulrahman.com/) · [LinkedIn](https://www.linkedin.com/in/habashy-abdulrahman) · [X](https://x.com/H0Abdulrahman)
+[Portfolio](https://habashyabdulrahman.com/) · [LinkedIn](https://www.linkedin.com/in/habashyabdelrahman) · [X](https://x.com/H0Abdulrahman)
